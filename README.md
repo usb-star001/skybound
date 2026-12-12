@@ -4,6 +4,10 @@
 [![rank](https://make.fun/badge/best-flight-game-20261126-0057/usb-star001/skybound/rank.svg)](https://make.fun/bounty/best-flight-game-20261126-0057/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
 [![reward](https://make.fun/badge/best-flight-game-20261126-0057/usb-star001/skybound/reward.svg)](https://make.fun/bounty/best-flight-game-20261126-0057?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261126-0057)
 
+**[▶ Play Skybound in your browser](https://usb-star001.github.io/skybound/)** — no install, works on phone and desktop.
+
+[![Skybound cover](screenshots/1-start.jpg)](https://usb-star001.github.io/skybound/)
+
 A side-view endless flight game for the [make.fun "Make the best flight game" bounty](https://make.fun/c/best-flight-game-20261126-0057). Fly the dawn route: thread the gold rings, dodge birds, hot-air balloons and storm clouds, watch the fuel gauge, and see how far you get before the sky wins.
 
 ## Play
